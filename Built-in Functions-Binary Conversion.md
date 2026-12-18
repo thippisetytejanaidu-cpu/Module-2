@@ -16,6 +16,7 @@ a = 16
 binary_value = bin(a)
 
 print("Decimal Number:", a)
+
 print("Binary Representation:", binary_value)
 
 ## Output
